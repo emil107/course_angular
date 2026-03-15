@@ -1,0 +1,49 @@
+.container {
+  padding: 30px 0;
+}
+
+.row {
+  gap: 20px;
+  justify-content: center;
+}
+
+.card {
+  border: none;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+  height: 200px;
+  object-fit: contain;
+  padding: 15px;
+  background: #f8f9fa;
+}
+
+.card-body {
+  text-align: center;
+}
+
+.card-title {
+  font-size: 16px;
+  font-weight: 600;
+  min-height: 45px;
+}
+
+.card-text {
+  font-size: 18px;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.btn-primary {
+  width: 100%;
+  border-radius: 6px;
+}

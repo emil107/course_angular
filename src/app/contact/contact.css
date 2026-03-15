@@ -1,0 +1,89 @@
+.hk-contact-card {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 35px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+.hk-contact-head {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.hk-contact-head h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.hk-contact-head p {
+  font-size: 14px;
+  color: #777;
+}
+
+.hk-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.hk-input-group {
+  position: relative;
+}
+
+.hk-input-group input,
+.hk-input-group textarea {
+  width: 100%;
+  padding: 12px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  transition: 0.3s;
+}
+
+.hk-input-group label {
+  position: absolute;
+  left: 10px;
+  top: 12px;
+  color: #777;
+  font-size: 14px;
+  pointer-events: none;
+  background: #fff;
+  padding: 0 5px;
+  transition: 0.3s;
+}
+
+.hk-input-group input:focus,
+.hk-input-group textarea:focus {
+  border-color: #007bff;
+}
+
+.hk-input-group input:focus + label,
+.hk-input-group input:valid + label,
+.hk-input-group textarea:focus + label,
+.hk-input-group textarea:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #007bff;
+}
+
+.hk-submit-btn {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #007bff;
+  color: #fff;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hk-submit-btn:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
